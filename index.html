@@ -14,23 +14,10 @@
 
 <div class="site-wrapper">
 
-  <!-- ── Header ───────────────────────────────────────────────
-       The header image is the full banner (logo + mountain photo).
-       When a higher-res logo is available, split into two divs:
-         .header-logo  (left, logo only)
-         .header-photo (right, mountain photo)
-       and update style.css accordingly. For now the single
-       image spans the full width.
-  ──────────────────────────────────────────────────────────── -->
   <header class="site-header">
     <div class="header-full" role="img" aria-label="Booky Joint – Mammoth Lakes, CA"></div>
   </header>
 
-  <!-- ── Navigation ───────────────────────────────────────────
-       To add more pages later, copy a <li> line, update the
-       href and label, and uncomment. The "active" class
-       highlights the current page.
-  ──────────────────────────────────────────────────────────── -->
   <nav class="main-nav" aria-label="Main navigation">
     <ul>
       <li><a href="index.html" class="active">Home</a></li>
@@ -41,10 +28,10 @@
     </ul>
   </nav>
 
-  <!-- ── Welcome with Hours ──────────────────────────── -->
+  <!-- Welcome -->
   <div class="card welcome-card">
     <div class="welcome-row">
-      <!-- Hours — left column -->
+      <!-- Hours left column -->
       <div class="welcome-hours">
         <h3>Store Hours</h3>
         <table>
@@ -66,7 +53,7 @@
         <p class="hours-note">Hours change seasonally</p>
       </div>
 
-      <!-- Welcome text — right column -->
+      <!-- Welcome text, right column -->
       <div class="welcome-text">
         <h2>Welcome to Booky Joint!</h2>
         <p>Mammoth Lakes' independent, locally owned bookstore since 1975. Stop in to browse our large selection of new and used books, art supplies, toys, games, Lego, maps, magazines, cards, and gifts — all nestled under beautiful Mammoth Mountain.</p>
@@ -80,10 +67,10 @@
     </div>
   </div>
 
-  <!-- ── Main content ─────────────────────────────────────────── -->
+  <!-- Main content -->
   <div class="content-area">
 
-    <!-- We Carry -->
+    <!-- We Carry... -->
     <div class="card">
       <h2 style="text-align:center;">We Carry</h2>
       <ul class="carry-list">
@@ -101,16 +88,15 @@
       </ul>
     </div>
 
-    <!-- Image carousel — full width below -->
+    <!-- Image carousel, full width -->
     <div class="carousel-heading">
       <h2>Check out what we’ve got</h2>
       <p>Discover a few of our favorite stock, local finds, and store highlights.</p>
     </div>
     <div class="carousel-container">
       <div class="carousel-slide" id="carouselSlide">
-        <!-- Images loaded dynamically from images/carousel-manifest.json -->
       </div>
-      
+
       <button id="prevBtn">❮</button>
       <button id="nextBtn">❯</button>
     </div>
@@ -124,11 +110,11 @@
       </div>
     </div>
 
-  </div><!-- /content-area -->
+  </div>
 
-</div><!-- /site-wrapper -->
+</div>
 
-<!-- ── Footer ──────────────────────────────────────────────────── -->
+<!-- Footer stuff -->
 <footer>
   <div class="footer-inner">
 
@@ -148,11 +134,7 @@
 
     <div class="footer-hours">
       <h4>Store Hours</h4>
-      <!--
-        ╔══════════════════════════════════╗
-        ║   UPDATE HOURS HERE EACH SEASON  ║
-        ╚══════════════════════════════════╝
-      -->
+      <!-- Update as needed -->
       <p>
         Hours: 9:30am – 8pm daily<br>
         Thanksgiving Day: Closed<br>
@@ -161,7 +143,6 @@
         Christmas Day: Closed
       </p>
       <p class="hours-seasonal">Hours change seasonally.</p>
-      <!-- END HOURS SECTION -->-->
     </div>
 
   </div>
