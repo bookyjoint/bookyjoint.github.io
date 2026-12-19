@@ -328,6 +328,13 @@ nav.main-nav ul li a.active {
   text-align: center;
 }
 
+.welcome-hours h4 {
+  font-family: var(--font-display);
+  font-size: .8rem;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
 .welcome-hours table {
   width: 100%;
   font-size: 0.8rem;
